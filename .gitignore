@@ -1,0 +1,20 @@
+# ---- Visual Studio / .NET ----
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.lock.json
+*.local.json
+
+# build çıktıları / paketler
+*.nupkg
+*.zip
+
+# Rider / VS Code (opsiyonel)
+.idea/
+.vscode/
+
+# gizli bilgiler
+**/appsettings.Development.json
+**/secrets.json
