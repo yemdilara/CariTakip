@@ -1,0 +1,9 @@
+
+  {
+    "ServerUrl": "http://localhost:3001",
+    "LaunchCommand": "npm start",
+    "WorkingDirectory": "..\\..\\caritakip-frontend"
+  }
+
+
+

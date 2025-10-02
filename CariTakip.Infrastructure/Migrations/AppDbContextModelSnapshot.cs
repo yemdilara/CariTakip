@@ -229,9 +229,6 @@ namespace CariTakip.Infrastructure.Migrations
                     b.Property<Guid>("DepoId")
                         .HasColumnType("uuid");
 
-                    b.Property<Guid>("DepoId1")
-                        .HasColumnType("uuid");
-
                     b.Property<decimal>("Miktar")
                         .HasPrecision(18, 2)
                         .HasColumnType("numeric(18,2)");
@@ -243,16 +240,9 @@ namespace CariTakip.Infrastructure.Migrations
                     b.Property<Guid>("UrunId")
                         .HasColumnType("uuid");
 
-                    b.Property<Guid>("UrunId1")
-                        .HasColumnType("uuid");
-
                     b.HasKey("Id");
 
                     b.HasIndex("DepoId");
-
-                    b.HasIndex("DepoId1");
-
-                    b.HasIndex("UrunId1");
 
                     b.HasIndex("UrunId", "DepoId")
                         .IsUnique();
@@ -356,27 +346,11 @@ namespace CariTakip.Infrastructure.Migrations
                         .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
-                    b.HasOne("CariTakip.Domain.Entities.Depo", "Depo")
-                        .WithMany()
-                        .HasForeignKey("DepoId1")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
                     b.HasOne("CariTakip.Domain.Entities.Urun", null)
                         .WithMany()
                         .HasForeignKey("UrunId")
                         .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
-
-                    b.HasOne("CariTakip.Domain.Entities.Urun", "Urun")
-                        .WithMany()
-                        .HasForeignKey("UrunId1")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("Depo");
-
-                    b.Navigation("Urun");
                 });
 
             modelBuilder.Entity("CariTakip.Domain.Entities.Belge", b =>

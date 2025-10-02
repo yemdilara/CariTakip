@@ -14,6 +14,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CariTakip.WebApi", "CariTak
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CariTakip.Application", "CariTakip.Application\CariTakip.Application.csproj", "{390716DE-FB15-4AA8-9BC8-1BAE08018DF6}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cari-frontend", "cari-frontend\cari-frontend.csproj", "{26234F5A-8C7C-427D-A938-D8583BFD7621}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -36,6 +38,10 @@ Global
 		{390716DE-FB15-4AA8-9BC8-1BAE08018DF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{390716DE-FB15-4AA8-9BC8-1BAE08018DF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{390716DE-FB15-4AA8-9BC8-1BAE08018DF6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26234F5A-8C7C-427D-A938-D8583BFD7621}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26234F5A-8C7C-427D-A938-D8583BFD7621}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26234F5A-8C7C-427D-A938-D8583BFD7621}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26234F5A-8C7C-427D-A938-D8583BFD7621}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
